@@ -4,7 +4,9 @@
 
 Shows how to put a banner and an interstitial of AdMob in a SwiftUI app.
 
-<!-- shots -->
+| Banner | Interstitial |
+| :---: | :---: |
+| <img src="docs/screenshots/banner.png" width="220" alt="Banner"> | <img src="docs/screenshots/interstitial.png" width="220" alt="Interstitial"> |
 
 ## How it works
 
